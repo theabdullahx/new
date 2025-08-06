@@ -1,0 +1,42 @@
+h1{
+     color: rgb(255, 255, 255);
+     font-weight: 900px;
+     font-size: 240px;
+     font-family: brush script MT;
+     background-color: rgb(8, 197, 8);
+     text-align: center;
+     line-height: 250px;
+}
+h2{
+     line-height: 78px ;
+     color: rgb(255, 255, 0);
+     text-align: center;
+     font-weight: 600px;
+     font-size: 90px;
+     background-color: green;
+     font-family: garamond ;
+}
+h3{
+      color:  rgb(230, 226, 226);
+     text-align: center;
+     font-size: 2rem;
+     font-weight: 600;
+     background-color: green;
+     font-family: 'Courier New', monospace;    
+}
+h4{
+     color:  rgb(230, 226, 226);
+     text-align: center;
+     font-size: 2rem;
+     font-weight: 600;
+     background-color: green;
+     font-family: 'Courier New', monospace;
+}
+h5{
+     color: rgb(230, 226, 226);
+     text-align: center;
+     font-size: 2rem;
+     font-weight: 600;
+     background-color: green;
+     font-family:'Courier New', monospace;
+}
